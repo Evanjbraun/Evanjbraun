@@ -6,12 +6,6 @@ I’m **Evan Braun**, a full-stack engineer. I build production systems across f
 - **[Homebase](https://github.com/Evanjbraun/homebase)** — a local-first assistant and action center: messages, email, calendar, pull requests, and tickets on one page, with one click to hand a task to a Claude Code or Codex session you watch.
 - **Bronze Agent Harness** — a modular Python harness for Pydantic AI agents: permissions, human approval, guardrails, and evals, each attached in one line. Private for now.
 
-<p align="center">
-  <a href="#projects">Projects</a> ·
-  <a href="#upstream">Upstream</a> ·
-  <a href="#contact">Contact</a>
-</p>
-
 ## Projects
 
 <table>
