@@ -1,8 +1,14 @@
 I’m **Evan Braun**, a full-stack engineer. I build production systems across frontend, backend, and cloud infrastructure, and lately local-first tools that put AI coding agents to work.
 
+<p align="center">
+  <a href="https://github.com/Evanjbraun/bronze-ai-video-editor">
+    <img src="https://raw.githubusercontent.com/Evanjbraun/bronze-ai-video-editor/main/.github/banner.png" width="100%" alt="Bronze AI Video Editor: a split-flap board flipping from BRAUN to BRONZE.">
+  </a>
+</p>
+
 ## Selected work
 
-- **[Bronze AI Video Editor](https://github.com/Evanjbraun/bronze-ai-video-editor)** — an AI video editor for memes and short-form clips, built on HyperFrames. A coding agent finds the clips, writes the edit, checks every punchline frame, and renders the MP4 locally on Windows or macOS.
+- **[Bronze AI Video Editor](https://github.com/Evanjbraun/bronze-ai-video-editor)** — an open-source AI video editor your coding agent runs on your machine. It asks a few questions, cuts your clips to the beat of a song, and shows every change in a live preview before one final render. Windows and macOS. [See the demo](https://github.com/Evanjbraun/bronze-ai-video-editor#readme).
 - **[Homebase](https://github.com/Evanjbraun/homebase)** — a local-first assistant and action center: messages, email, calendar, pull requests, and tickets on one page, with one click to hand a task to a Claude Code or Codex session you watch.
 - **Bronze Agent Harness** — a modular Python harness for Pydantic AI agents: permissions, human approval, guardrails, and evals, each attached in one line. Private for now.
 
